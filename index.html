@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pempek Heritage Sriwijaya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#beranda" aria-label="Beranda">
+      <div class="logo">Pempek<br><span>HERITAGE</span></div>
+      <small>SRIWIJAYA</small>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Buka menu">☰</button>
+
+    <nav id="navMenu">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#produk">Produk</a>
+      <a href="#paket">Paket</a>
+      <a href="#promo">Promo</a>
+      <a href="#member">Member</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="openSearch" aria-label="Cari produk">🔍</button>
+      <button class="icon-btn cart-btn" id="openCart" aria-label="Keranjang">🛒<span id="cartCount">0</span></button>
+      <a class="btn dark" href="#produk">Pesan Sekarang</a>
+    </div>
+  </header>
+
+  <main class="page" id="beranda">
+    <section class="hero card">
+      <div class="hero-text">
+        <h1>Cita Rasa Asli<br>Palembang</h1>
+        <h3>Sejak Dulu, Selalu Di Hati</h3>
+        <p>Pempek Heritage Sriwijaya hadir dengan resep turun-temurun dan bahan pilihan untuk keluarga tercinta.</p>
+        <a class="btn gold" href="#produk">Pesan Sekarang</a>
+      </div>
+      <div class="hero-img">
+        <img src="https://cdn.phototourl.com/free/2026-06-07-45b9cb7a-6331-48b4-974e-5279d2e8c0e6.jpg" alt="Pempek" />
+      </div>
+      <div class="dots">● ● ●</div>
+    </section>
+
+    <section class="catalog card" id="produk">
+      <div class="section-title">
+        <h2>Katalog Produk</h2>
+        <button class="outline" id="toggleProducts">Lihat Semua ›</button>
+      </div>
+      <div class="search-inline">
+        <input type="text" id="searchInput" placeholder="Cari pempek, paket, atau harga..." />
+        <select id="categoryFilter" aria-label="Filter kategori">
+          <option value="semua">Semua</option>
+          <option value="pempek">Pempek</option>
+          <option value="paket">Paket</option>
+        </select>
+      </div>
+      <div class="products" id="productList"></div>
+      <p class="empty" id="emptyProduct">Produk tidak ditemukan.</p>
+    </section>
+
+    <section class="features card" id="tentang">
+      <h2>Kenapa Harus Pempek Heritage Sriwijaya?</h2>
+      <div class="feature-grid">
+        <div><span>🏆</span><b>Resep Asli Palembang</b></div>
+        <div><span>🛡️</span><b>Bahan Pilihan Berkualitas</b></div>
+        <div><span>💼</span><b>Higienis & Terpercaya</b></div>
+        <div><span>🍽️</span><b>Rasa Konsisten Setiap Saat</b></div>
+        <div><span>💰</span><b>Harga Terjangkau</b></div>
+      </div>
+    </section>
+
+    <section class="promo card" id="promo">
+      <h2>Voucher Promo</h2>
+      <div class="voucher-wrap" id="voucherList"></div>
+      <small>*Voucher dapat digunakan di website & WhatsApp</small>
+    </section>
+
+    <section class="member card" id="member">
+      <h2>Member Card Digital</h2>
+      <div class="member-layout">
+        <form class="member-form" id="memberForm">
+          <input type="text" id="memberName" placeholder="Nama member" required />
+          <input type="tel" id="memberPhone" placeholder="No. WhatsApp" required />
+          <button class="btn gold" type="submit">Buat Member</button>
+        </form>
+        <div class="member-card">
+          <div>
+            <div class="mini-logo">Pempek Heritage</div>
+            <p>SRIWIJAYA MEMBER</p>
+            <h3 id="cardNumber">0001 2024 0001</h3>
+            <small>Berlaku s/d 12/2027</small>
+          </div>
+          <div class="qr" id="qrBox">▦</div>
+        </div>
+      </div>
+      <div class="member-benefit">
+        <span>🎟️ Diskon Pesanan</span>
+        <span>⭐ Poin Setiap Pembelian</span>
+        <span>🎂 Birthday Reward</span>
+        <span>🎁 Akses Promo Eksklusif</span>
+      </div>
+    </section>
+
+    <section class="order card" id="paket">
+      <h2>Cara Pemesanan</h2>
+      <div class="steps">
+        <div class="step"><span>🧾</span><b>Pilih Produk</b><p>Pilih produk favorit dari website atau katalog.</p></div>
+        <i>➜</i>
+        <div class="step"><span>🛒</span><b>Check Out</b><p>Isi data diri dan metode pembayaran.</p></div>
+        <i>➜</i>
+        <div class="step"><span>✅</span><b>Konfirmasi</b><p>Pesanan diproses setelah pembayaran.</p></div>
+        <i>➜</i>
+        <div class="step"><span>📦</span><b>Produk Dikirim</b><p>Pesanan sampai dengan aman.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <div>💬 Pesan Sekarang via WhatsApp<br><a id="footerWa" href="https://wa.me/6289636117356" target="_blank">0896 3611 7356</a></div>
+    <div>🌐 Kunjungi Website Kami<br><b>www.pempekheritagesriwijaya.com</b></div>
+    <div>📷 Follow Instagram Kami<br><a href="https://instagram.com/pempekheritagesriwijaya" target="_blank">@pempekheritagesriwijaya</a></div>
+  </footer>
+
+  <div class="modal" id="cartModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="close" data-close="cartModal">×</button>
+      <h2>Keranjang Pesanan</h2>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="voucher-check">
+        <input id="couponInput" type="text" placeholder="Masukkan kode voucher" />
+        <button id="applyCoupon">Pakai</button>
+      </div>
+      <div class="total-box">
+        <p>Subtotal <b id="subtotalText">Rp 0</b></p>
+        <p>Diskon <b id="discountText">Rp 0</b></p>
+        <h3>Total <span id="totalText">Rp 0</span></h3>
+      </div>
+      <form id="checkoutForm" class="checkout-form">
+        <input type="text" id="customerName" placeholder="Nama lengkap" required />
+        <input type="text" id="customerAddress" placeholder="Alamat pengiriman" required />
+        <select id="paymentMethod" required>
+          <option value="Transfer Bank">Transfer Bank</option>
+          <option value="COD">COD</option>
+          <option value="QRIS">QRIS</option>
+        </select>
+        <button class="btn gold" type="submit">Checkout via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Berhasil</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
